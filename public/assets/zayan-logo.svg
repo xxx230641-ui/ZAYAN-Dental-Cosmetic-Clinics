@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 185" fill="none" role="img" aria-label="ZAYAN Dental Cosmetic Clinics Logo">
+  <g stroke="#5B9FD3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M188 76 C188 43, 198 21, 217 21 C228 21, 236 27, 245 36" stroke-width="14" />
+    <path d="M225 56 C243 44, 260 19, 281 19 C304 19, 315 44, 311 86 C308 117, 297 148, 283 166" stroke-width="14" />
+    <path d="M224 72 C238 92, 266 92, 281 72" stroke-width="6.5" />
+    <line x1="219" y1="71" x2="229" y2="71" stroke-width="3.2" />
+    <line x1="276" y1="71" x2="286" y2="71" stroke-width="3.2" />
+  </g>
+  <text x="16" y="136" fill="#292833" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="900" letter-spacing="2">ZAYAN</text>
+  <text x="19" y="164" fill="#292833" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="700" letter-spacing="1.2">DENTAL COSMETIC CLINICS</text>
+</svg>

@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --zayan-blue: #5B9FD3;
+  --zayan-blue-hover: #4689BD;
+  --zayan-charcoal: #292833;
+  --zayan-ice: #EFF7FC;
+  --zayan-gray: #F6F7F9;
+  --zayan-white: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'IBM Plex Sans Arabic', 'Manrope', 'DM Sans', system-ui, sans-serif;
+}
+
+html[dir="ltr"] {
+  font-family: 'Manrope', 'DM Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+}
+
+html[dir="rtl"] {
+  font-family: 'IBM Plex Sans Arabic', 'Manrope', system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
